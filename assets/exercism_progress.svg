@@ -109,7 +109,7 @@
         fill="#5e5086">
     <animate attributeName="width"
              from="0"
-             to="13"
+             to="12"
              dur="1.5s"
              fill="freeze"
              calcMode="spline"
@@ -118,7 +118,7 @@
   </rect>
 
   <text x="470.0" y="217.66666666666666"
-        class="progress-text">3.74%</text>
+        class="progress-text">3.67%</text>
 
   <text x="20" y="252.66666666666666" class="label">Java :</text>
 
@@ -139,7 +139,7 @@
   </rect>
 
   <text x="470.0" y="252.66666666666666"
-        class="progress-text">1.26%</text>
+        class="progress-text">1.25%</text>
 
   <text x="20" y="287.6666666666667" class="label">Perl :</text>
 
