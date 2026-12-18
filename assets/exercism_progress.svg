@@ -46,7 +46,7 @@
         fill="#89e051">
     <animate attributeName="width"
              from="0"
-             to="7"
+             to="6"
              dur="1.5s"
              fill="freeze"
              calcMode="spline"
@@ -55,7 +55,7 @@
   </rect>
 
   <text x="470.0" y="112.66666666666667"
-        class="progress-text">2.06%</text>
+        class="progress-text">1.82%</text>
 
   <text x="20" y="147.66666666666666" class="label">C :</text>
 
@@ -172,7 +172,7 @@
         fill="#3572A5">
     <animate attributeName="width"
              from="0"
-             to="221"
+             to="219"
              dur="1.5s"
              fill="freeze"
              calcMode="spline"
@@ -181,7 +181,7 @@
   </rect>
 
   <text x="470.0" y="322.6666666666667"
-        class="progress-text">63.27%</text>
+        class="progress-text">62.84%</text>
 
 
 </svg>
